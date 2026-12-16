@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 Ik werk momenteel met Javascript en React<br>👯 Ik ben opzoek naar een stage<br>🤝 Ik ben opzoek naar hulp met coderen<br>🌱 Ik ben momenteel een half jaar geleden begonnen met coderen<br>💬 Stel me vragen om me te leren kennen<br>⚡ Fun fact: De BMW-logo stelt geen draaiende propeller voor, maar is gebaseerd op de vlag van Beieren! 🚗💨
+🔭 Ik werk momenteel met Javascript en React<br>👯 Ik ben opzoek naar een stage<br>🤝 Ik ben opzoek naar hulp met coderen<br>🌱 Ik ben momenteel 2 jaar geleden begonnen met coderen<br>💬 Stel me vragen om me te leren kennen<br>⚡ Fun fact: De BMW-logo stelt geen draaiende propeller voor, maar is gebaseerd op de vlag van Beieren! 🚗💨
 
 
 # 💻 Tech Stack:
